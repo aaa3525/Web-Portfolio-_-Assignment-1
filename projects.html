@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Amnah Asrar - Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+
+        .project-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center; 
+            border: 3px solid #1E1E1E;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Decorative Shapes -->
+    <div class="shape-semicircle-1"></div>
+    <div class="shape-semicircle-2"></div>
+    <div class="shape-quarter-1"></div>
+    <div class="shape-blob-1"></div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Amnah Asrar</span>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="goals.html">Goals</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html" class="nav-button">Amnah</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <h1>My Projects</h1>
+        <p style="margin-bottom: 2rem;">Here are some of the exciting projects I've worked on in blockchain development.</p>
+        
+        <div class="project-card">
+            <img src="memorygamesepolia.jpg" alt="Memory Game Sepolia" class="project-image">
+            <div class="project-details">
+                <h2>Memory Game dApp — Sepolia Testnet</h2>
+                <p>A decentralized memory card game with on-chain score tracking using MetaMask and Sepolia testnet. Players can record their scores directly on the blockchain and compete for the top spot.</p>
+                
+                <div class="tech-tags">
+                    <span class="tech-tag">Solidity</span>
+                    <span class="tech-tag">Ethers.js</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Sepolia</span>
+                </div>
+                
+                <p><strong>Contract Address:</strong> 0xa4008680ccf4DBB6990117616A8833CdD6c53b7c</p>
+                <p><strong>Features:</strong> Score tracking, leaderboard, MetaMask integration</p>
+                
+                <div class="project-links">
+                    <a href="https://github.com/aaa3525/MemoryGamedApp.git" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="memorygametruffle.jpeg" alt="Memory Game Truffle" class="project-image">
+            <div class="project-details">
+                <h2>Memory Game dApp — Truffle + Ganache</h2>
+                <p>Enhanced version of the memory game deployed using Truffle Suite on Ganache local blockchain. Features professional development workflow with automated deployment scripts.</p>
+                
+                <div class="tech-tags">
+                    <span class="tech-tag">Solidity</span>
+                    <span class="tech-tag">Truffle</span>
+                    <span class="tech-tag">Ganache</span>
+                    <span class="tech-tag">Web3.js</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                </div>
+                
+                <p><strong>Features:</strong> Score based on moves and time, top 5 leaderboard, local blockchain deployment</p>
+                
+                <div class="project-links">
+                    <a href="https://github.com/aaa3525/Memory-Card-Truffle" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="sonicrunnerdapp.png" alt="Sonic Ring Runner" class="project-image">
+            <div class="project-details">
+                <h2>Sonic Ring Runner 🦔💍</h2>
+                <p>A retro-inspired infinite runner game integrated with Ethereum Blockchain. Players run as Sonic, collect rings, avoid obstacles, and mint their scores as ERC-20 tokens on Sepolia Testnet.</p>
+                
+                <div class="tech-tags">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Solidity</span>
+                    <span class="tech-tag">ERC-20</span>
+                    <span class="tech-tag">Ethers.js</span>
+                    <span class="tech-tag">Tailwind CSS</span>
+                </div>
+                
+                <p><strong>Features:</strong> Play-to-mint, ERC-20 tokens, on-chain leaderboard, theme shop, multiple characters</p>
+                
+                <div class="project-links">
+                    <a href="https://github.com/aaa3525/SonicRingRunner" class="btn-small" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+
+
+    <footer>
+        <p>&copy; 2026 Amnah Asrar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        document.addEventListener('click', function(event) {
+            var navLinks = document.getElementById('navLinks');
+            var menuToggle = document.querySelector('.menu-toggle');
+            
+            if (navLinks && menuToggle && !navLinks.contains(event.target) && !menuToggle.contains(event.target)) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 640) {
+                var navLinks = document.getElementById('navLinks');
+                if (navLinks) navLinks.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Amnah Asrar - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Additional responsive fixes */
+        @media (max-width: 480px) {
+            .nav-container {
+                position: relative;
+            }
+            
+            .nav-links {
+                top: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+    <div class="shape-semicircle-1"></div>
+    <div class="shape-semicircle-2"></div>
+    <div class="shape-quarter-1"></div>
+    <div class="shape-blob-1"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Amnah Asrar</span>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="goals.html">Goals</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html" class="nav-button">Amnah</a>
+            </div>
+        </div>
+    </nav>
+
+  
+    <div class="container">
+        <h1>My Gallery</h1>
+        <p style="margin-bottom: 2rem;">A glimpse into my interests and inspirations.</p>
+        
+        <div class="gallery-grid">
+           
+            <div class="gallery-item">
+                <img src="re4.jpg" alt="Horror Games" class="gallery-image">
+                <div class="gallery-caption">🎮 Horror Games - My Favorite Genre</div>
+            </div>
+            
+            
+            <div class="gallery-item">
+                <img src="undertale.png" alt="Story-Rich Games" class="gallery-image">
+                <div class="gallery-caption">📖 Games with Compelling Storylines</div>
+            </div>
+        
+            <div class="gallery-item">
+                <img src="creative.png" alt="Creative Writing" class="gallery-image">
+                <div class="gallery-caption">✍️ Creative Writing</div>
+            </div>
+            <div class="gallery-item">
+                <img src="travel.JPG" alt="Travelling" class="gallery-image">
+                <div class="gallery-caption">✈️ Travelling</div>
+            </div>
+            <div class="gallery-item">
+                <img src="ve.png" alt="Video Editing" class="gallery-image">
+                <div class="gallery-caption">🎥 Video Editing</div>
+            </div>
+             <div class="gallery-item">
+                <img src="bh.png" alt="My home" class="gallery-image">
+                <div class="gallery-caption">🏠 Born & Raised in Bahrain</div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Amnah Asrar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        document.addEventListener('click', function(event) {
+            var navLinks = document.getElementById('navLinks');
+            var menuToggle = document.querySelector('.menu-toggle');
+            
+            if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 640) {
+                document.getElementById('navLinks').classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

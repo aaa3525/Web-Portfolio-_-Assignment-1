@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amnah Asrar - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<div class="shape-semicircle-1"></div>
+<div class="shape-semicircle-2"></div>
+<div class="shape-quarter-1"></div>
+<div class="shape-blob-1"></div>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Amnah Asrar</div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="goals.html">Career Goals</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Personal Profile</h1>
+        
+        <div class="profile-header">
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/amnah-a-ba65a035b/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/aaa3525" target="_blank"><i class="fab fa-github"></i></a>
+                    
+                </div>
+            </div>
+            
+            <div>
+                <h2>About Me</h2>
+                <p style="margin-bottom: 1.5rem; line-height: 1.8;">
+                    I'm Amnah Asrar, a passionate FinTech student at FAST-NUCES University, Islamabad Campus, 
+                    currently in my 6th semester. My journey in technology has been driven by a deep curiosity 
+                    about how things work and a desire to create meaningful solutions.
+                </p>
+                
+                <h3>Education</h3>
+                <div style="background: var(--background-light); padding: 1.5rem; border-radius: var(--border-radius);">
+                    <p><strong>High School Diploma</strong><br>
+                    International School of Chouiefat, Sabis - Manama, Bahrain</p>
+                    
+                    <p style="margin-top: 1rem;"><strong>Bachelor's in FinTech (Current)</strong><br>
+                    FAST-NUCES University, Islamabad Campus<br>
+                    6th Semester Student</p>
+                </div>
+                
+                <h3 style="margin-top: 2rem;">Bio</h3>
+                <p style="line-height: 1.8;">
+                    I have a strong interest in programming and blockchain technology. Throughout my academic 
+                    journey, I've worked on various projects that combine my love for gaming with blockchain 
+                    technology. I believe in continuous learning and am always excited to take on new challenges 
+                    that enhance my skills and knowledge.
+                </p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Amnah Asrar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

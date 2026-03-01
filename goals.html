@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amnah Asrar - Career Goals</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="shape-semicircle-1"></div>
+<div class="shape-semicircle-2"></div>
+<div class="shape-quarter-1"></div>
+<div class="shape-blob-1"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Amnah Asrar</div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="goals.html">Career Goals</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>My Career Goals</h1>
+        
+        <div class="goals-container">
+            <!-- Short-term Goals -->
+            <div class="goal-section">
+                <h2><i class="fas fa-clock" style="margin-right: 10px;"></i>Short-Term Goals (1-2 Years)</h2>
+                <ul class="goal-list">
+                    <li>Learn coding well enough to kickstart game development journey</li>
+                    <li>Complete advanced courses Web Programming</li>
+                    <li>Contribute to open-source blockchain gaming projects</li>
+                    <li>Build a portfolio of 5+ mini-games</li>
+                </ul>
+            </div>
+            
+            <!-- Long-term Goals -->
+            <div class="goal-section">
+                <h2><i class="fas fa-rocket" style="margin-right: 10px;"></i>Long-Term Goals (3-5+ Years)</h2>
+                <ul class="goal-list">
+                    <li>Develop and launch my own original game.</li>
+                    <li>Work as a lead game developer at a innovative studio.</li>
+                    <li>Create a game that combines horror elements.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="quote-box">
+            <p>"You didn't get this far by giving up, did you?"</p>
+            <p class="quote-author">- Toby Fox</p>
+        </div>
+    </div>
+
+
+    <footer>
+        <p>&copy; 2026 Amnah Asrar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

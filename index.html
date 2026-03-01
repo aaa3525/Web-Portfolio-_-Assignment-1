@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Amnah Asrar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Additional responsive fixes */
+        @media (max-width: 480px) {
+            .nav-container {
+                position: relative;
+            }
+            
+            .nav-links {
+                top: 60px;
+            }
+            
+            h1 br {
+                display: none;
+            }
+            
+            .hero-content {
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Decorative Shapes -->
+    <div class="shape-semicircle-1"></div>
+    <div class="shape-semicircle-2"></div>
+    <div class="shape-quarter-1"></div>
+    <div class="shape-blob-1"></div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>Amnah Asrar</span>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="goals.html">Goals</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html" class="nav-button">Amnah</a>
+            </div>
+        </div>
+    </nav>
+
+  
+    <div class="container">
+       
+        <section class="hero">
+            <div class="hero-content">
+                <p class="small-intro">👋 Hey, I'm</p>
+                <h1>Amnah Asrar,<br>a FinTech student.</h1>
+                <p>I care a lot about using blockchain for positive impact, and enjoy creating user-centric, delightful Web3 experiences.</p>
+                <a href="projects.html" class="cta-button">View My Work</a>
+            </div>
+                
+              
+                <div class="image-card">
+                    <img src="amnahasrar.jpeg" alt="Amnah Asrar" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+    
+        <section class="services-section">
+            <h2 class="section-title">What I can do for you</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon icon-product-design">🎨</div>
+                    <h3>Blockchain Games</h3>
+                    <p>I specialize in creating Web3 games with Solidity smart contracts and seamless blockchain integration.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon icon-ux-ui">📱</div>
+                    <h3>dApp Development</h3>
+                    <p>I can design and develop decentralized applications with user-friendly interfaces and robust backend.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon icon-education">📚</div>
+                    <h3>Smart Contracts</h3>
+                    <p>I create secure, efficient smart contracts for various use cases including gaming and DeFi applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: clamp(2rem, 6vw, 4rem);">
+            <h2 style="text-align: center;">Explore My Portfolio</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon" style="background: var(--pink);">👤</div>
+                    <h3 class="card-title">Personal Profile</h3>
+                    <p class="card-description">Learn more about my background, education, and connect with me on social media.</p>
+                    <a href="profile.html" class="btn-small" style="margin-top: 1rem;">View Profile</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon" style="background: var(--teal);">🚀</div>
+                    <h3 class="card-title">Projects</h3>
+                    <p class="card-description">Explore my blockchain-based games including Memory Game dApps and Sonic Ring Runner.</p>
+                    <a href="projects.html" class="btn-small" style="margin-top: 1rem;">View Projects</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon" style="background: var(--yellow);">⚡</div>
+                    <h3 class="card-title">Skills & Interests</h3>
+                    <p class="card-description">Check out my technical skills, proficiency levels, and personal interests.</p>
+                    <a href="skills.html" class="btn-small" style="margin-top: 1rem;">View Skills</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+   
+    <footer>
+        <p>&copy; 2026 Amnah Asrar. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        document.addEventListener('click', function(event) {
+            var navLinks = document.getElementById('navLinks');
+            var menuToggle = document.querySelector('.menu-toggle');
+            
+            if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 640) {
+                document.getElementById('navLinks').classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
